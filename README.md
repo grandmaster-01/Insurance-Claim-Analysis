@@ -103,7 +103,7 @@ Contributions, issues, and feature requests are welcome!
 This project is available for educational and research purposes.
 
 ## 👤 Author
-**grandmaster-01**
+**Umesh Naik**
 
 ---
 *This project demonstrates the application of statistical analysis techniques to insurance claims data for business intelligence and risk management.*
