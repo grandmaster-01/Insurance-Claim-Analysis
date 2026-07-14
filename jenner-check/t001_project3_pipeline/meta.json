@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_project3_pipeline",
+  "source_file": "Project_3.sas",
+  "source_blob_sha": "ed8786c4eba5bc15f1c08ec47ff88e35b7711bb8",
+  "source_commit": "c464983933888ce06a76edc9fcc51092fd227d9d",
+  "notes": "Insurance claims pipeline (steps 2-10) run verbatim; upstream Step 1 proc import of two CSVs (not in repo) replaced by two inline DATA steps building policy_master/claims_history with the documented columns. Exercises PROC SORT, DATA merge, PROC SQL, PROC MEANS, PROC CORR, PROC LOGISTIC, PROC TRANSPOSE. Deterministic across repeat POSTs."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-14T13:48:41+00:00",
+  "_captured_run_id": "r_4b6d4b7d5b52449f99a11268b3b3a46b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote merged_data (20 rows, 8 columns).",
+    "NOTE: Table customer_claims_summary created.",
+    "NOTE: Wrote customer_risk (10 rows, 4 columns).",
+    "NOTE: Wrote top_5_hospitals (3 rows, 2 columns).",
+    "NOTE: PROC LOGISTIC data=merged_data_log"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
