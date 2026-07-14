@@ -1,0 +1,80 @@
+                    The CORR Procedure
+            3 Variables:    Age   claim_count   total_claim_amount
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+Age                       10     43.50000     10.39498     435.00000    29.00000     61.00000
+claim_count               10      2.00000      1.15470      20.00000     1.00000      4.00000
+total_claim_amount        10  17790.00000  11723.33381  177900.00000  3400.00000  36300.00000
+   Pearson Correlation Coefficients, N = 10
+          Prob > |r| under H0: Rho=0
+                 ageclaim_counttotal_claim_amount
+--------  --------  --------  --------
+age        1.00000  -0.07406  -0.34980
+              .       0.8389    0.3218
+claim_count  -0.07406   1.00000   0.94228
+            0.8389      .       <.0001
+total_claim_amount  -0.34980   0.94228   1.00000
+            0.3218    <.0001      .
+                                     
+---------------------------  --------
+Number of Observations Read        20
+Number of Observations Used        20
+
+             Response Profile             
+  Probability modeled is Fraud_Flag='1'   
+
+Ordered Value  Fraud_Flag  Total Frequency
+-------------  ----------  ---------------
+            1  0                        14
+            2  1                         6
+
+             Class Level Information              
+
+Class             Levels  Values                  
+--------------  --------  ------------------------
+Hospital_ID            3  H01 H02 H03             
+Diagnosis_Code         5  D100 D200 D300 D400 D500
+
+                                             
+---------------------------------------------
+Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                                                                                     
+---------------------------------------------------------------------------------------------------------------------
+WARNING: There is possibly a quasi-complete separation of data points. The maximum likelihood estimate may not exist.
+
+The LOGISTIC Procedure
+Response Variable: Fraud_Flag
+
+Criterion     Value
+---------  --------
+AIC          23.283
+-2 Log L      7.283
+SC           31.249
+
+              Analysis of Maximum Likelihood Estimates               
+
+Parameter       Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  --------  --------------  ---------------  ----------
+Intercept       -30.0963               .           0.0000      1.0000
+Claim_Amount     -0.0005          0.0004           1.9495      0.1626
+Hospital_ID      37.0699               .           0.0000      1.0000
+Hospital_ID      31.4055               .           0.0000      1.0000
+Diagnosis_Code   -3.5157          5.7753           0.3706      0.5427
+Diagnosis_Code   -3.8712          5.4716           0.5006      0.4793
+Diagnosis_Code   32.4546               .           0.0000      1.0000
+Diagnosis_Code    3.3847          5.4657           0.3835      0.5357
+
+                           Odds Ratio Estimates                            
+
+Effect                 Point Estimate  95% Wald CL Lower  95% Wald CL Upper
+--------------  ---------------------  -----------------  -----------------
+Hospital_ID     12567862446939852.000                  .                  .
+Hospital_ID        43576769938396.242                  .                  .
+Diagnosis_Code                  0.030              0.000           2449.718
+Diagnosis_Code                  0.021              0.000            946.678
+Diagnosis_Code    124410206164160.047                  .                  .
+Diagnosis_Code                 29.510              0.001        1325513.004
+Claim_Amount                    0.999              0.999              1.000
+
